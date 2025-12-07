@@ -1,0 +1,98 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+/*header*/
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar{
+    box-shadow: 0px 0px 10px rgb(191, 190, 190);
+    width: 95%;
+}
+#navbarScroll{
+    margin-left: 15%;
+}
+.navbar-nav{
+    margin-right: 18%;
+    display: flex;
+    gap:20px;
+}
+.icon i{
+    color: grey;
+}
+
+/*acceuil*/
+.sec1{
+    border: 1px sold grey;
+}
+
+/*about*/
+#about{
+    background: #faf9fb;
+}
+#login{
+    box-shadow: 0px 0px 10px rgb(222, 221, 221);
+    height: 200px;
+}
+.box-services{
+    box-shadow: 0px 0px 10px rgb(212, 211, 211);
+    height: 250px;
+    width: 400px;
+}
+.box-services i, h3{
+    color: orange;
+    font-size: 25px;
+}
+#accordionExample{
+    width: 80%;
+}
+#contact{
+    background: #faf9fb;
+}
+input{
+    height: 50px;
+    border: 0.2px solid grey;
+    border-radius: 7px;
+}
+textarea{
+    height: 105px;
+    border: 0.2px solid grey;
+    border-radius: 7px;
+}
+.icon-address i{
+    color: #e87533;
+    font-size: 20px;
+    margin-right: 10px;
+}
+#formulaire{
+    background: white;
+    box-shadow: 0px 0px 10px rgb(220, 217, 217);
+    height: 500px ;
+}
+.icon-footer{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 0.5px solid grey;
+}
+.icon-footer i{
+    color: grey;
+}
+@media screen {
+    header{
+        height: auto;
+        align-items: flex-start;
+    }
+    .accueil{
+        margin-top: 100px;
+    }
+}
